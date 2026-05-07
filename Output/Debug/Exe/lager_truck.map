@@ -1,0 +1,725 @@
+***********************************************************************************************
+***                                                                                         ***
+***                                   LINK INFORMATION                                    ***
+***                                                                                         ***
+***********************************************************************************************
+
+Linker version:
+
+  SEGGER ARM Linker 4.44d compiled Apr  7 2026 10:17:01
+  Copyright (c) 2017-2025 SEGGER Microcontroller GmbH    www.segger.com
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                    MODULE SUMMARY                                     ***
+***                                                                                         ***
+***********************************************************************************************
+
+Memory use by input file:
+
+  Object File                                       RX Code     RO Data     RW Data     ZI Data
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  main.o                                                150                                    
+  SEGGER_THUMB_Startup.o                                 20                                    
+  startup_stm32l432xx.o                                   2                                    
+  stm32l432xx_Vectors.o                                 396                                    
+  stm32l4xx_hal.o                                       214                       5           4
+  stm32l4xx_hal_cortex.o                                422                                    
+  stm32l4xx_hal_msp.o                                    60                                    
+  stm32l4xx_hal_pwr_ex.o                                176                                    
+  stm32l4xx_hal_rcc.o                                 3 068                                    
+  stm32l4xx_it.o                                         32                                    
+  STM32L4xx_Startup.o                                    24                                    
+  system_stm32l4xx.o                                    324          64           4            
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (12 objects)                               4 888          64           9           4
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a
+                                                         74                                    
+  strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a
+                                                        104                                    
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (2 archives)                                 178                                    
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Linker created (shared data, fills, blocks):                       48                   2 048
+  =============================================  ==========  ==========  ==========  ==========
+  Total:                                              5 066         112           9       2 052
+  =============================================  ==========  ==========  ==========  ==========
+
+Memory use by archive member:
+
+  Archive member                                    RX Code     RO Data     RW Data     ZI Data
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+                                                         74                                    
+  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+                                                        104                                    
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (2 members from 2 archives)                  178                                    
+  Objects (12 files)                                  4 888          64           9           4
+  Linker created (shared data, fills, blocks):                       48                   2 048
+  =============================================  ==========  ==========  ==========  ==========
+  Total:                                              5 066         112           9       2 052
+  =============================================  ==========  ==========  ==========  ==========
+
+Memory use by linker:
+
+  Description                                       RX Code     RO Data     RW Data     ZI Data
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Initialization table                                               48                        
+  Memory for block 'stack'                                                                2 048
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Subtotal (linker created):                                         48                   2 048
+  ---------------------------------------------  ----------  ----------  ----------  ----------
+  Objects (12 files)                                  4 888          64           9           4
+  Archives (2 files)                                    178                                    
+  =============================================  ==========  ==========  ==========  ==========
+  Total:                                              5 066         112           9       2 052
+  =============================================  ==========  ==========  ==========  ==========
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                    SECTION DETAIL                                     ***
+***                                                                                         ***
+***********************************************************************************************
+
+Sections by address:
+
+  Range              Symbol or [section] Name         Size  Al  Init  Ac  Object File
+  -----------------  -------------------------  ----------  --  ----  --  -----------
+  08000000-0800018B  _vectors                          396  512
+                                                                Code  RX  stm32l432xx_Vectors.o
+  0800018C-0800019F  _start                             20   4  Code  RX  SEGGER_THUMB_Startup.o
+  080001A0-080001DB  HAL_MspInit                        60   4  Code  RX  stm32l4xx_hal_msp.o
+  080001DC-080001EB  AHBPrescTable                      16   4  Cnst  RO  system_stm32l4xx.o
+  080001EC-0800021B  MSIRangeTable                      48   4  Cnst  RO  system_stm32l4xx.o
+  0800021C-08000233  SystemInit                         24   4  Code  RX  system_stm32l4xx.o
+  08000234-0800035F  SystemCoreClockUpdate             300   4  Code  RX  system_stm32l4xx.o
+  08000360-080003DB  HAL_InitTick                      124   4  Code  RX  stm32l4xx_hal.o
+  080003DC-080003F7  HAL_IncTick                        28   4  Code  RX  stm32l4xx_hal.o
+  080003F8-08000403  HAL_GetTick                        12   4  Code  RX  stm32l4xx_hal.o
+  08000404-08000443  __NVIC_SetPriorityGrouping
+                                                        64   4  Code  RX  stm32l4xx_hal_cortex.o
+  08000444-08000457  __NVIC_GetPriorityGrouping
+                                                        20   4  Code  RX  stm32l4xx_hal_cortex.o
+  08000458-080004A7  __NVIC_SetPriority                 80   4  Code  RX  stm32l4xx_hal_cortex.o
+  080004A8-080004E7  SysTick_Config                     64   4  Code  RX  stm32l4xx_hal_cortex.o
+  080004E8-080004F7  HAL_PWREx_GetVoltageRange          16   4  Code  RX  stm32l4xx_hal_pwr_ex.o
+  080004F8-08000597  HAL_PWREx_ControlVoltageScaling
+                                                       160   4  Code  RX  stm32l4xx_hal_pwr_ex.o
+  08000598-08000DCB  HAL_RCC_OscConfig               2 100   4  Code  RX  stm32l4xx_hal_rcc.o
+  08000DCC-08000FCB  HAL_RCC_ClockConfig               512   4  Code  RX  stm32l4xx_hal_rcc.o
+  08000FCC-080010D7  HAL_RCC_GetSysClockFreq           268   4  Code  RX  stm32l4xx_hal_rcc.o
+  080010D8-08001193  RCC_SetFlashLatencyFromMSIRange
+                                                       188   4  Code  RX  stm32l4xx_hal_rcc.o
+  08001194-080011FB  __aeabi_memclr                    104   4  Code  RX  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  080011FC-08001201  Error_Handler                       6   2  Code  RX  main.o
+  08001202-08001203  NMI_Handler                         2   2  Code  RX  stm32l4xx_it.o
+  08001204-08001205  HardFault_Handler                   2   2  Code  RX  stm32l4xx_it.o
+  08001206-08001207  MemManage_Handler                   2   2  Code  RX  stm32l4xx_it.o
+  08001208-08001209  BusFault_Handler                    2   2  Code  RX  stm32l4xx_it.o
+  0800120A-0800120B  UsageFault_Handler                  2   2  Code  RX  stm32l4xx_it.o
+  0800120C-08001215  SysTick_Handler                    10   2  Code  RX  stm32l4xx_it.o
+  08001216-08001247  HAL_Init                           50   2  Code  RX  stm32l4xx_hal.o
+  08001248-080012AD  NVIC_EncodePriority               102   2  Code  RX  stm32l4xx_hal_cortex.o
+  080012AE-080012BF  HAL_NVIC_SetPriorityGrouping
+                                                        18   2  Code  RX  stm32l4xx_hal_cortex.o
+  080012C0-080012F5  HAL_NVIC_SetPriority               54   2  Code  RX  stm32l4xx_hal_cortex.o
+  080012F6-080012F7  Infinite_Loop                       2   2  Code  RX  startup_stm32l432xx.o
+  080012F8-0800130F  reset_handler                      24   2  Code  RX  STM32L4xx_Startup.o
+  08001310-0800131B  main                               12   2  Code  RX  main.o
+  0800131C-0800139F  SystemClock_Config                132   2  Code  RX  main.o
+  080013A0-080013A3  SVC_Handler                         4   2  Code  RX  stm32l4xx_it.o
+  080013A4-080013A7  DebugMon_Handler                    4   2  Code  RX  stm32l4xx_it.o
+  080013A8-080013AB  PendSV_Handler                      4   2  Code  RX  stm32l4xx_it.o
+  080013AC-080013BF  HAL_SYSTICK_Config                 20   2  Code  RX  stm32l4xx_hal_cortex.o
+  080013C0-080013C3  [.init_array]                       4   4  ----  --  STM32L4xx_Startup.o
+  080013C4-080013E7  __SEGGER_init_ctors                36   4  Code  RX  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  080013E8-0800140B  __SEGGER_init_table__              36   4  Cnst  RO  [ Linker created ]
+  0800140C-08001417  __SEGGER_init_data__               12   4  Cnst  RO  [ Linker created ]
+  08001418-08001429  __SEGGER_init_zero                 18   2  Code  RX  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0800142A-0800143D  __SEGGER_init_copy                 20   2  Code  RX  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0800143E-0FFFFFFF  ( UNUSED .=.+134212546 )   134 212 546
+                                                             -  ----  -   -
+  10000000-10000003  uwTick                              4   4  Zero  ZI  stm32l4xx_hal.o
+  10000004-10000007  uwTickPrio                          4   4  Init  RW  stm32l4xx_hal.o
+  10000008-1000000B  SystemCoreClock                     4   4  Init  RW  system_stm32l4xx.o
+  1000000C-1000000C  uwTickFreq                          1   1  Init  RW  stm32l4xx_hal.o
+  1000000D-2000B7FF  ( UNUSED .=.+268482547 )   268 482 547
+                                                             -  ----  -   -
+  2000B800-2000BFFF  [.bss.block.stack]              2 048   8  None  ZI  [ Linker created ]
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                      SYMBOL LIST                                      ***
+***                                                                                         ***
+***********************************************************************************************
+
+Function symbols by name:
+
+  Symbol name                   Address        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ----------  -----  ----  --  -----------
+  ADC1_IRQHandler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  BusFault_Handler           0x08001209           2      2  Code  Gb  stm32l4xx_it.o
+  BusFault_Handler           0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  CAN1_RX0_IRQHandler        0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  CAN1_RX1_IRQHandler        0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  CAN1_SCE_IRQHandler        0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  CAN1_TX_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  COMP_IRQHandler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  CRS_IRQHandler             0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel1_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel2_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel3_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel4_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel5_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel6_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel7_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel1_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel2_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel3_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel4_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel5_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel6_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel7_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DebugMon_Handler           0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  DebugMon_Handler           0x080013A5           4      2  Code  Gb  stm32l4xx_it.o
+  EXTI0_IRQHandler           0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI15_10_IRQHandler       0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI1_IRQHandler           0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI2_IRQHandler           0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI3_IRQHandler           0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI4_IRQHandler           0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI9_5_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  Error_Handler              0x080011FD           6      2  Code  Gb  main.o
+  FLASH_IRQHandler           0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  FPU_IRQHandler             0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  HAL_GetTick                0x080003F9          12      4  Code  Wk  stm32l4xx_hal.o
+  HAL_IncTick                0x080003DD          28      4  Code  Wk  stm32l4xx_hal.o
+  HAL_Init                   0x08001217          50      2  Code  Gb  stm32l4xx_hal.o
+  HAL_InitTick               0x08000361         124      4  Code  Wk  stm32l4xx_hal.o
+  HAL_MspInit                0x080001A1          60      4  Code  Gb  stm32l4xx_hal_msp.o
+  HAL_NVIC_SetPriority       0x080012C1          54      2  Code  Gb  stm32l4xx_hal_cortex.o
+  HAL_NVIC_SetPriorityGrouping
+                             0x080012AF          18      2  Code  Gb  stm32l4xx_hal_cortex.o
+  HAL_PWREx_ControlVoltageScaling
+                             0x080004F9         160      4  Code  Gb  stm32l4xx_hal_pwr_ex.o
+  HAL_PWREx_GetVoltageRange  0x080004E9          16      4  Code  Gb  stm32l4xx_hal_pwr_ex.o
+  HAL_RCC_ClockConfig        0x08000DCD         512      4  Code  Gb  stm32l4xx_hal_rcc.o
+  HAL_RCC_GetSysClockFreq    0x08000FCD         268      4  Code  Gb  stm32l4xx_hal_rcc.o
+  HAL_RCC_OscConfig          0x08000599       2 100      4  Code  Gb  stm32l4xx_hal_rcc.o
+  HAL_SYSTICK_Config         0x080013AD          20      2  Code  Gb  stm32l4xx_hal_cortex.o
+  HardFault_Handler          0x08001205           2      2  Code  Gb  stm32l4xx_it.o
+  HardFault_Handler          0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  I2C1_ER_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  I2C1_EV_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  I2C3_ER_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  I2C3_EV_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  LPTIM1_IRQHandler          0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  LPTIM2_IRQHandler          0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  LPUART1_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  MemManage_Handler          0x08001207           2      2  Code  Gb  stm32l4xx_it.o
+  MemManage_Handler          0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  NMI_Handler                0x08001203           2      2  Code  Gb  stm32l4xx_it.o
+  NMI_Handler                0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  NVIC_EncodePriority        0x08001249         102      2  Code  Lc  stm32l4xx_hal_cortex.o
+  PVD_PVM_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  PendSV_Handler             0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  PendSV_Handler             0x080013A9           4      2  Code  Gb  stm32l4xx_it.o
+  QUADSPI_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  RCC_IRQHandler             0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  RCC_SetFlashLatencyFromMSIRange
+                             0x080010D9         188      4  Code  Lc  stm32l4xx_hal_rcc.o
+  RNG_IRQHandler             0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  RTC_Alarm_IRQHandler       0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  RTC_WKUP_IRQHandler        0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  Reset_Handler              0x080012F9                  2  Code  Gb  STM32L4xx_Startup.o
+  SAI1_IRQHandler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  SPI1_IRQHandler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  SPI3_IRQHandler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  SVC_Handler                0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  SVC_Handler                0x080013A1           4      2  Code  Gb  stm32l4xx_it.o
+  SWPMI1_IRQHandler          0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  SysTick_Config             0x080004A9          64      4  Code  Lc  stm32l4xx_hal_cortex.o
+  SysTick_Handler            0x0800120D          10      2  Code  Gb  stm32l4xx_it.o
+  SysTick_Handler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  SystemClock_Config         0x0800131D         132      2  Code  Gb  main.o
+  SystemCoreClockUpdate      0x08000235         300      4  Code  Gb  system_stm32l4xx.o
+  SystemInit                 0x0800021D          24      4  Code  Gb  system_stm32l4xx.o
+  TAMP_STAMP_IRQHandler      0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  TIM1_BRK_TIM15_IRQHandler  0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  TIM1_CC_IRQHandler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  TIM1_TRG_COM_IRQHandler    0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  TIM1_UP_TIM16_IRQHandler   0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  TIM2_IRQHandler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  TIM6_DAC_IRQHandler        0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  TIM7_IRQHandler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  TSC_IRQHandler             0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  USART1_IRQHandler          0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  USART2_IRQHandler          0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  USB_IRQHandler             0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  UsageFault_Handler         0x0800120B           2      2  Code  Gb  stm32l4xx_it.o
+  UsageFault_Handler         0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  WWDG_IRQHandler            0x080012F7           2      2  Code  Wk  startup_stm32l432xx.o
+  __NVIC_GetPriorityGrouping
+                             0x08000445          20      4  Code  Lc  stm32l4xx_hal_cortex.o
+  __NVIC_SetPriority         0x08000459          80      4  Code  Lc  stm32l4xx_hal_cortex.o
+  __NVIC_SetPriorityGrouping
+                             0x08000405          64      4  Code  Lc  stm32l4xx_hal_cortex.o
+  __SEGGER_init_copy         0x0800142B          20      2  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __SEGGER_init_ctors        0x080013C5          26      4  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __SEGGER_init_done         0x08000197                  4  Code  Gb  SEGGER_THUMB_Startup.o
+  __SEGGER_init_zero         0x08001419          18      2  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memclr             0x08001195         104      4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memclr4            0x08001195                  4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memclr8            0x08001195                  4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memset             0x08001197                  4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memset4            0x08001197                  4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memset8            0x08001197                  4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __startup_complete         0x08000197                  4  Code  Gb  SEGGER_THUMB_Startup.o
+  _start                     0x0800018D          14      4  Code  Gb  SEGGER_THUMB_Startup.o
+  exit                       0x0800019B           2      4  Code  Gb  SEGGER_THUMB_Startup.o
+  main                       0x08001311          12      2  Code  Gb  main.o
+  memset                     0x0800119D                  4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  reset_handler              0x080012F9                  2  Code  Gb  STM32L4xx_Startup.o
+
+Function symbols by address:
+
+     Address  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  -------------------------  ----------  -----  ----  --  -----------
+  0x0800018D  _start                             14      4  Code  Gb  SEGGER_THUMB_Startup.o
+  0x08000197  __startup_complete                         4  Code  Gb  SEGGER_THUMB_Startup.o
+  0x08000197  __SEGGER_init_done                         4  Code  Gb  SEGGER_THUMB_Startup.o
+  0x0800019B  exit                                2      4  Code  Gb  SEGGER_THUMB_Startup.o
+  0x080001A1  HAL_MspInit                        60      4  Code  Gb  stm32l4xx_hal_msp.o
+  0x0800021D  SystemInit                         24      4  Code  Gb  system_stm32l4xx.o
+  0x08000235  SystemCoreClockUpdate             300      4  Code  Gb  system_stm32l4xx.o
+  0x08000361  HAL_InitTick                      124      4  Code  Wk  stm32l4xx_hal.o
+  0x080003DD  HAL_IncTick                        28      4  Code  Wk  stm32l4xx_hal.o
+  0x080003F9  HAL_GetTick                        12      4  Code  Wk  stm32l4xx_hal.o
+  0x08000405  __NVIC_SetPriorityGrouping
+                                                 64      4  Code  Lc  stm32l4xx_hal_cortex.o
+  0x08000445  __NVIC_GetPriorityGrouping
+                                                 20      4  Code  Lc  stm32l4xx_hal_cortex.o
+  0x08000459  __NVIC_SetPriority                 80      4  Code  Lc  stm32l4xx_hal_cortex.o
+  0x080004A9  SysTick_Config                     64      4  Code  Lc  stm32l4xx_hal_cortex.o
+  0x080004E9  HAL_PWREx_GetVoltageRange          16      4  Code  Gb  stm32l4xx_hal_pwr_ex.o
+  0x080004F9  HAL_PWREx_ControlVoltageScaling
+                                                160      4  Code  Gb  stm32l4xx_hal_pwr_ex.o
+  0x08000599  HAL_RCC_OscConfig               2 100      4  Code  Gb  stm32l4xx_hal_rcc.o
+  0x08000DCD  HAL_RCC_ClockConfig               512      4  Code  Gb  stm32l4xx_hal_rcc.o
+  0x08000FCD  HAL_RCC_GetSysClockFreq           268      4  Code  Gb  stm32l4xx_hal_rcc.o
+  0x080010D9  RCC_SetFlashLatencyFromMSIRange
+                                                188      4  Code  Lc  stm32l4xx_hal_rcc.o
+  0x08001195  __aeabi_memclr8                            4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x08001195  __aeabi_memclr4                            4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x08001195  __aeabi_memclr                    104      4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x08001197  __aeabi_memset8                            4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x08001197  __aeabi_memset4                            4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x08001197  __aeabi_memset                             4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x0800119D  memset                                     4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x080011FD  Error_Handler                       6      2  Code  Gb  main.o
+  0x08001203  NMI_Handler                         2      2  Code  Gb  stm32l4xx_it.o
+  0x08001205  HardFault_Handler                   2      2  Code  Gb  stm32l4xx_it.o
+  0x08001207  MemManage_Handler                   2      2  Code  Gb  stm32l4xx_it.o
+  0x08001209  BusFault_Handler                    2      2  Code  Gb  stm32l4xx_it.o
+  0x0800120B  UsageFault_Handler                  2      2  Code  Gb  stm32l4xx_it.o
+  0x0800120D  SysTick_Handler                    10      2  Code  Gb  stm32l4xx_it.o
+  0x08001217  HAL_Init                           50      2  Code  Gb  stm32l4xx_hal.o
+  0x08001249  NVIC_EncodePriority               102      2  Code  Lc  stm32l4xx_hal_cortex.o
+  0x080012AF  HAL_NVIC_SetPriorityGrouping
+                                                 18      2  Code  Gb  stm32l4xx_hal_cortex.o
+  0x080012C1  HAL_NVIC_SetPriority               54      2  Code  Gb  stm32l4xx_hal_cortex.o
+  0x080012F7  WWDG_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  UsageFault_Handler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  USB_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  USART2_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  USART1_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TSC_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TIM7_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TIM6_DAC_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TIM2_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TIM1_UP_TIM16_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TIM1_TRG_COM_IRQHandler             2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TIM1_CC_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TIM1_BRK_TIM15_IRQHandler           2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  TAMP_STAMP_IRQHandler               2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  SysTick_Handler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  SWPMI1_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  SVC_Handler                         2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  SPI3_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  SPI1_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  SAI1_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  RTC_WKUP_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  RTC_Alarm_IRQHandler                2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  RNG_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  RCC_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  QUADSPI_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  PendSV_Handler                      2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  PVD_PVM_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  NMI_Handler                         2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  MemManage_Handler                   2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  LPUART1_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  LPTIM2_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  LPTIM1_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  I2C3_EV_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  I2C3_ER_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  I2C1_EV_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  I2C1_ER_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  HardFault_Handler                   2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  FPU_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  FLASH_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  EXTI9_5_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  EXTI4_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  EXTI3_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  EXTI2_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  EXTI1_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  EXTI15_10_IRQHandler                2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  EXTI0_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DebugMon_Handler                    2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA2_Channel7_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA2_Channel6_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA2_Channel5_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA2_Channel4_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA2_Channel3_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA2_Channel2_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA2_Channel1_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA1_Channel7_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA1_Channel6_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA1_Channel5_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA1_Channel4_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA1_Channel3_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA1_Channel2_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  DMA1_Channel1_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  CRS_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  COMP_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  CAN1_TX_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  CAN1_SCE_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  CAN1_RX1_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  CAN1_RX0_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  BusFault_Handler                    2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F7  ADC1_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  0x080012F9  reset_handler                              2  Code  Gb  STM32L4xx_Startup.o
+  0x080012F9  Reset_Handler                              2  Code  Gb  STM32L4xx_Startup.o
+  0x08001311  main                               12      2  Code  Gb  main.o
+  0x0800131D  SystemClock_Config                132      2  Code  Gb  main.o
+  0x080013A1  SVC_Handler                         4      2  Code  Gb  stm32l4xx_it.o
+  0x080013A5  DebugMon_Handler                    4      2  Code  Gb  stm32l4xx_it.o
+  0x080013A9  PendSV_Handler                      4      2  Code  Gb  stm32l4xx_it.o
+  0x080013AD  HAL_SYSTICK_Config                 20      2  Code  Gb  stm32l4xx_hal_cortex.o
+  0x080013C5  __SEGGER_init_ctors                26      4  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x08001419  __SEGGER_init_zero                 18      2  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  0x0800142B  __SEGGER_init_copy                 20      2  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+
+Function symbols by descending size:
+
+  Symbol name                      Size  Align  Type  Bd  Object File
+  -------------------------  ----------  -----  ----  --  -----------
+  HAL_RCC_OscConfig               2 100      4  Code  Gb  stm32l4xx_hal_rcc.o
+  HAL_RCC_ClockConfig               512      4  Code  Gb  stm32l4xx_hal_rcc.o
+  SystemCoreClockUpdate             300      4  Code  Gb  system_stm32l4xx.o
+  HAL_RCC_GetSysClockFreq           268      4  Code  Gb  stm32l4xx_hal_rcc.o
+  RCC_SetFlashLatencyFromMSIRange
+                                    188      4  Code  Lc  stm32l4xx_hal_rcc.o
+  HAL_PWREx_ControlVoltageScaling
+                                    160      4  Code  Gb  stm32l4xx_hal_pwr_ex.o
+  SystemClock_Config                132      2  Code  Gb  main.o
+  HAL_InitTick                      124      4  Code  Wk  stm32l4xx_hal.o
+  __aeabi_memclr                    104      4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  NVIC_EncodePriority               102      2  Code  Lc  stm32l4xx_hal_cortex.o
+  __NVIC_SetPriority                 80      4  Code  Lc  stm32l4xx_hal_cortex.o
+  SysTick_Config                     64      4  Code  Lc  stm32l4xx_hal_cortex.o
+  __NVIC_SetPriorityGrouping
+                                     64      4  Code  Lc  stm32l4xx_hal_cortex.o
+  HAL_MspInit                        60      4  Code  Gb  stm32l4xx_hal_msp.o
+  HAL_NVIC_SetPriority               54      2  Code  Gb  stm32l4xx_hal_cortex.o
+  HAL_Init                           50      2  Code  Gb  stm32l4xx_hal.o
+  HAL_IncTick                        28      4  Code  Wk  stm32l4xx_hal.o
+  __SEGGER_init_ctors                26      4  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  SystemInit                         24      4  Code  Gb  system_stm32l4xx.o
+  HAL_SYSTICK_Config                 20      2  Code  Gb  stm32l4xx_hal_cortex.o
+  __NVIC_GetPriorityGrouping
+                                     20      4  Code  Lc  stm32l4xx_hal_cortex.o
+  __SEGGER_init_copy                 20      2  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  HAL_NVIC_SetPriorityGrouping
+                                     18      2  Code  Gb  stm32l4xx_hal_cortex.o
+  __SEGGER_init_zero                 18      2  Code  Wk  SEGGER_crtinit.o (SEGGER_crtinit_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  HAL_PWREx_GetVoltageRange          16      4  Code  Gb  stm32l4xx_hal_pwr_ex.o
+  _start                             14      4  Code  Gb  SEGGER_THUMB_Startup.o
+  HAL_GetTick                        12      4  Code  Wk  stm32l4xx_hal.o
+  main                               12      2  Code  Gb  main.o
+  SysTick_Handler                    10      2  Code  Gb  stm32l4xx_it.o
+  Error_Handler                       6      2  Code  Gb  main.o
+  DebugMon_Handler                    4      2  Code  Gb  stm32l4xx_it.o
+  PendSV_Handler                      4      2  Code  Gb  stm32l4xx_it.o
+  SVC_Handler                         4      2  Code  Gb  stm32l4xx_it.o
+  ADC1_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  BusFault_Handler                    2      2  Code  Gb  stm32l4xx_it.o
+  BusFault_Handler                    2      2  Code  Wk  startup_stm32l432xx.o
+  CAN1_RX0_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  CAN1_RX1_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  CAN1_SCE_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  CAN1_TX_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  COMP_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  CRS_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel1_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel2_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel3_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel4_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel5_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel6_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA1_Channel7_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel1_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel2_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel3_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel4_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel5_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel6_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DMA2_Channel7_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  DebugMon_Handler                    2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI0_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI15_10_IRQHandler                2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI1_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI2_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI3_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI4_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  EXTI9_5_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  FLASH_IRQHandler                    2      2  Code  Wk  startup_stm32l432xx.o
+  FPU_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  HardFault_Handler                   2      2  Code  Gb  stm32l4xx_it.o
+  HardFault_Handler                   2      2  Code  Wk  startup_stm32l432xx.o
+  I2C1_ER_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  I2C1_EV_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  I2C3_ER_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  I2C3_EV_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  LPTIM1_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  LPTIM2_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  LPUART1_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  MemManage_Handler                   2      2  Code  Gb  stm32l4xx_it.o
+  MemManage_Handler                   2      2  Code  Wk  startup_stm32l432xx.o
+  NMI_Handler                         2      2  Code  Gb  stm32l4xx_it.o
+  NMI_Handler                         2      2  Code  Wk  startup_stm32l432xx.o
+  PVD_PVM_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  PendSV_Handler                      2      2  Code  Wk  startup_stm32l432xx.o
+  QUADSPI_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  RCC_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  RNG_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  RTC_Alarm_IRQHandler                2      2  Code  Wk  startup_stm32l432xx.o
+  RTC_WKUP_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  SAI1_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  SPI1_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  SPI3_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  SVC_Handler                         2      2  Code  Wk  startup_stm32l432xx.o
+  SWPMI1_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  SysTick_Handler                     2      2  Code  Wk  startup_stm32l432xx.o
+  TAMP_STAMP_IRQHandler               2      2  Code  Wk  startup_stm32l432xx.o
+  TIM1_BRK_TIM15_IRQHandler           2      2  Code  Wk  startup_stm32l432xx.o
+  TIM1_CC_IRQHandler                  2      2  Code  Wk  startup_stm32l432xx.o
+  TIM1_TRG_COM_IRQHandler             2      2  Code  Wk  startup_stm32l432xx.o
+  TIM1_UP_TIM16_IRQHandler            2      2  Code  Wk  startup_stm32l432xx.o
+  TIM2_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  TIM6_DAC_IRQHandler                 2      2  Code  Wk  startup_stm32l432xx.o
+  TIM7_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  TSC_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  USART1_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  USART2_IRQHandler                   2      2  Code  Wk  startup_stm32l432xx.o
+  USB_IRQHandler                      2      2  Code  Wk  startup_stm32l432xx.o
+  UsageFault_Handler                  2      2  Code  Gb  stm32l4xx_it.o
+  UsageFault_Handler                  2      2  Code  Wk  startup_stm32l432xx.o
+  WWDG_IRQHandler                     2      2  Code  Wk  startup_stm32l432xx.o
+  exit                                2      4  Code  Gb  SEGGER_THUMB_Startup.o
+  Reset_Handler                              2  Code  Gb  STM32L4xx_Startup.o
+  __SEGGER_init_done                         4  Code  Gb  SEGGER_THUMB_Startup.o
+  __aeabi_memclr4                            4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memclr8                            4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memset                             4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memset4                            4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __aeabi_memset8                            4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  __startup_complete                         4  Code  Gb  SEGGER_THUMB_Startup.o
+  memset                                     4  Code  Wk  strasmops_arm.o (strops_unaligned_v7em_fpv4_sp_d16_hard_t_le_eabi_balanced.a)
+  reset_handler                              2  Code  Gb  STM32L4xx_Startup.o
+
+Read-write data symbols by name:
+
+  Symbol name                   Address        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ----------  -----  ----  --  -----------
+  SystemCoreClock            0x10000008           4      4  Init  Gb  system_stm32l4xx.o
+  uwTick                     0x10000000           4      4  Zero  Gb  stm32l4xx_hal.o
+  uwTickFreq                 0x1000000C           1         Init  Gb  stm32l4xx_hal.o
+  uwTickPrio                 0x10000004           4      4  Init  Gb  stm32l4xx_hal.o
+
+Read-write data symbols by address:
+
+     Address  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  -------------------------  ----------  -----  ----  --  -----------
+  0x10000000  uwTick                              4      4  Zero  Gb  stm32l4xx_hal.o
+  0x10000004  uwTickPrio                          4      4  Init  Gb  stm32l4xx_hal.o
+  0x10000008  SystemCoreClock                     4      4  Init  Gb  system_stm32l4xx.o
+  0x1000000C  uwTickFreq                          1         Init  Gb  stm32l4xx_hal.o
+
+Read-write data symbols by descending size:
+
+  Symbol name                      Size  Align  Type  Bd  Object File
+  -------------------------  ----------  -----  ----  --  -----------
+  SystemCoreClock                     4      4  Init  Gb  system_stm32l4xx.o
+  uwTick                              4      4  Zero  Gb  stm32l4xx_hal.o
+  uwTickPrio                          4      4  Init  Gb  stm32l4xx_hal.o
+  uwTickFreq                          1         Init  Gb  stm32l4xx_hal.o
+
+Read-only data symbols by name:
+
+  Symbol name                   Address        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ----------  -----  ----  --  -----------
+  AHBPrescTable              0x080001DC          16      4  Cnst  Gb  system_stm32l4xx.o
+  MSIRangeTable              0x080001EC          48      4  Cnst  Gb  system_stm32l4xx.o
+  __SEGGER_init_data__       0x0800140C        [12]      4  Cnst  Lc  [ Linker created ]
+  __SEGGER_init_table__      0x080013E8        [36]      4  Cnst  Lc  [ Linker created ]
+
+Read-only data symbols by address:
+
+     Address  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  -------------------------  ----------  -----  ----  --  -----------
+  0x080001DC  AHBPrescTable                      16      4  Cnst  Gb  system_stm32l4xx.o
+  0x080001EC  MSIRangeTable                      48      4  Cnst  Gb  system_stm32l4xx.o
+  0x080013E8  __SEGGER_init_table__            [36]      4  Cnst  Lc  [ Linker created ]
+  0x0800140C  __SEGGER_init_data__             [12]      4  Cnst  Lc  [ Linker created ]
+
+Untyped symbols by name:
+
+  Symbol name                     Value        Size  Align  Type  Bd  Object File
+  -------------------------  ----------  ----------  -----  ----  --  -----------
+  Default_Handler            0x080012F6           2      2  Code  Gb  startup_stm32l432xx.o
+  Infinite_Loop              0x080012F6         [2]      2  Code  Lc  startup_stm32l432xx.o
+  __FLASH1_segment_end__     0x08040000                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_size__    0x00040000                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_start__   0x08000000                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_used_end__
+                             0x0800143E                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_used_size__
+                             0x0000143E                     ----  Gb  [ Linker created ]
+  __FLASH1_segment_used_start__
+                             0x08000000                     ----  Gb  [ Linker created ]
+  __FLASH_segment_end__      0x08040000                     ----  Gb  [ Linker created ]
+  __FLASH_segment_size__     0x00040000                     ----  Gb  [ Linker created ]
+  __FLASH_segment_start__    0x08000000                     ----  Gb  [ Linker created ]
+  __FLASH_segment_used_end__
+                             0x0800143E                     ----  Gb  [ Linker created ]
+  __FLASH_segment_used_size__
+                             0x0000143E                     ----  Gb  [ Linker created ]
+  __FLASH_segment_used_start__
+                             0x08000000                     ----  Gb  [ Linker created ]
+  __HEAPSIZE__               0x00000400                     ----  Gb  [ Linker created ]
+  __RAM1_segment_end__       0x10004000                     ----  Gb  [ Linker created ]
+  __RAM1_segment_size__      0x00004000                     ----  Gb  [ Linker created ]
+  __RAM1_segment_start__     0x10000000                     ----  Gb  [ Linker created ]
+  __RAM1_segment_used_end__  0x1000000D                     ----  Gb  [ Linker created ]
+  __RAM1_segment_used_size__
+                             0x0000000D                     ----  Gb  [ Linker created ]
+  __RAM1_segment_used_start__
+                             0x10000000                     ----  Gb  [ Linker created ]
+  __RAM2_segment_end__       0x2000C000                     ----  Gb  [ Linker created ]
+  __RAM2_segment_size__      0x0000C000                     ----  Gb  [ Linker created ]
+  __RAM2_segment_start__     0x20000000                     ----  Gb  [ Linker created ]
+  __RAM2_segment_used_end__  0x2000C000                     ----  Gb  [ Linker created ]
+  __RAM2_segment_used_size__
+                             0x00000800                     ----  Gb  [ Linker created ]
+  __RAM2_segment_used_start__
+                             0x2000B800                     ----  Gb  [ Linker created ]
+  __RAM_segment_end__        0x2000C000                     ----  Gb  [ Linker created ]
+  __RAM_segment_size__       0x1000C000                     ----  Gb  [ Linker created ]
+  __RAM_segment_start__      0x10000000                     ----  Gb  [ Linker created ]
+  __RAM_segment_used_end__   0x2000C000                     ----  Gb  [ Linker created ]
+  __RAM_segment_used_size__  0x1000C000                     ----  Gb  [ Linker created ]
+  __RAM_segment_used_start__
+                             0x10000000                     ----  Gb  [ Linker created ]
+  __STACKSIZE_PROCESS__      0x00000000                     ----  Gb  [ Linker created ]
+  __STACKSIZE__              0x00000800                     ----  Gb  [ Linker created ]
+  __ctors_end__              0x080013C4                     ----  Gb  [ Linker created ]
+  __ctors_start__            0x080013C0                     ----  Gb  [ Linker created ]
+  __stack_end__              0x2000C000                     ----  Gb  [ Linker created ]
+  __thread_pointer$          0x00000000                     ----  Gb  [ Linker created ]
+  _vectors                   0x08000000       [396]    512  Code  Gb  stm32l432xx_Vectors.o
+  _vectors_end               0x0800018C                512  Code  Lc  stm32l432xx_Vectors.o
+
+Untyped symbols by address:
+
+       Value  Symbol name                      Size  Align  Type  Bd  Object File
+  ----------  -------------------------  ----------  -----  ----  --  -----------
+  0x00000000  __thread_pointer$                             ----  Gb  [ Linker created ]
+  0x00000000  __STACKSIZE_PROCESS__                         ----  Gb  [ Linker created ]
+  0x0000000D  __RAM1_segment_used_size__
+                                                            ----  Gb  [ Linker created ]
+  0x00000400  __HEAPSIZE__                                  ----  Gb  [ Linker created ]
+  0x00000800  __STACKSIZE__                                 ----  Gb  [ Linker created ]
+  0x00000800  __RAM2_segment_used_size__
+                                                            ----  Gb  [ Linker created ]
+  0x0000143E  __FLASH_segment_used_size__
+                                                            ----  Gb  [ Linker created ]
+  0x0000143E  __FLASH1_segment_used_size__
+                                                            ----  Gb  [ Linker created ]
+  0x00004000  __RAM1_segment_size__                         ----  Gb  [ Linker created ]
+  0x0000C000  __RAM2_segment_size__                         ----  Gb  [ Linker created ]
+  0x00040000  __FLASH_segment_size__                        ----  Gb  [ Linker created ]
+  0x00040000  __FLASH1_segment_size__                       ----  Gb  [ Linker created ]
+  0x08000000  _vectors                        [396]    512  Code  Gb  stm32l432xx_Vectors.o
+  0x08000000  __FLASH_segment_used_start__
+                                                            ----  Gb  [ Linker created ]
+  0x08000000  __FLASH_segment_start__                       ----  Gb  [ Linker created ]
+  0x08000000  __FLASH1_segment_used_start__
+                                                            ----  Gb  [ Linker created ]
+  0x08000000  __FLASH1_segment_start__                      ----  Gb  [ Linker created ]
+  0x0800018C  _vectors_end                             512  Code  Lc  stm32l432xx_Vectors.o
+  0x080012F6  Infinite_Loop                     [2]      2  Code  Lc  startup_stm32l432xx.o
+  0x080012F6  Default_Handler                     2      2  Code  Gb  startup_stm32l432xx.o
+  0x080013C0  __ctors_start__                               ----  Gb  [ Linker created ]
+  0x080013C4  __ctors_end__                                 ----  Gb  [ Linker created ]
+  0x0800143E  __FLASH_segment_used_end__
+                                                            ----  Gb  [ Linker created ]
+  0x0800143E  __FLASH1_segment_used_end__
+                                                            ----  Gb  [ Linker created ]
+  0x08040000  __FLASH_segment_end__                         ----  Gb  [ Linker created ]
+  0x08040000  __FLASH1_segment_end__                        ----  Gb  [ Linker created ]
+  0x10000000  __RAM_segment_used_start__
+                                                            ----  Gb  [ Linker created ]
+  0x10000000  __RAM_segment_start__                         ----  Gb  [ Linker created ]
+  0x10000000  __RAM1_segment_used_start__
+                                                            ----  Gb  [ Linker created ]
+  0x10000000  __RAM1_segment_start__                        ----  Gb  [ Linker created ]
+  0x1000000D  __RAM1_segment_used_end__                     ----  Gb  [ Linker created ]
+  0x10004000  __RAM1_segment_end__                          ----  Gb  [ Linker created ]
+  0x1000C000  __RAM_segment_used_size__                     ----  Gb  [ Linker created ]
+  0x1000C000  __RAM_segment_size__                          ----  Gb  [ Linker created ]
+  0x20000000  __RAM2_segment_start__                        ----  Gb  [ Linker created ]
+  0x2000B800  __RAM2_segment_used_start__
+                                                            ----  Gb  [ Linker created ]
+  0x2000C000  __stack_end__                                 ----  Gb  [ Linker created ]
+  0x2000C000  __RAM_segment_used_end__                      ----  Gb  [ Linker created ]
+  0x2000C000  __RAM_segment_end__                           ----  Gb  [ Linker created ]
+  0x2000C000  __RAM2_segment_used_end__                     ----  Gb  [ Linker created ]
+  0x2000C000  __RAM2_segment_end__                          ----  Gb  [ Linker created ]
+
+
+***********************************************************************************************
+***                                                                                         ***
+***                                     LINK SUMMARY                                      ***
+***                                                                                         ***
+***********************************************************************************************
+
+Memory breakdown:
+
+    5 066 bytes read-only  code    + 
+      112 bytes read-only  data    =   5 178 bytes read-only (total)
+    2 061 bytes read-write data
+
+Region summary:
+
+  Name        Range                     Size                 Used               Unused       Alignment Loss
+  ----------  -----------------  -----------  -------------------  -------------------  -------------------
+  FLASH       08000000-0803FFFF      262 144        5 182   1.98%      256 962  98.02%            0   0.00%
+  RAM1        10000000-10003FFF       16 384           13   0.08%       16 371  99.92%            0   0.00%
+  RAM2        20000000-2000BFFF       49 152        2 048   4.17%       47 104  95.83%            0   0.00%
+
+Link complete: 0 error.
