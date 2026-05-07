@@ -18,10 +18,16 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "dac.h"
+#include "spi.h"
+#include "tim.h"
+#include "usart.h"
+#include "gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "stm32l4xx.h"
+#include "stm32l4xx_hal_conf.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -31,6 +37,7 @@
 
 /* Private define ------------------------------------------------------------*/
 /* USER CODE BEGIN PD */
+void run_pwm_for_servo(void);
 
 /* USER CODE END PD */
 
@@ -84,8 +91,15 @@ int main(void)
   /* USER CODE END SysInit */
 
   /* Initialize all configured peripherals */
+  MX_GPIO_Init();
+  MX_DAC1_Init();
+  MX_SPI1_Init();
+  MX_TIM1_Init();
+  MX_TIM2_Init();
+  MX_USART1_UART_Init();
+  MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
-
+  run_pwm_for_servo();
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -144,6 +158,29 @@ void SystemClock_Config(void)
 }
 
 /* USER CODE BEGIN 4 */
+
+void run_pwm_for_servo(void){
+  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_1);
+  HAL_TIM_PWM_Start(&htim2, TIM_CHANNEL_2);
+
+  __HAL_TIM_SET_COMPARE(&htim2, TIM_CHANNEL_1, 1000);
+  __HAL_TIM_SET_COMPARE(&htim2, TIM_CHANNEL_2, 1000);
+
+
+}
+
+void run_pwm_for_motor(void){
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_1);
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_2);
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_3);
+  HAL_TIM_PWM_Start(&htim1, TIM_CHANNEL_4);
+
+  __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_1, 50);
+  __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_2, 50);
+  __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_3, 50);
+  __HAL_TIM_SET_COMPARE(&htim1, TIM_CHANNEL_4, 50);
+}
+
 
 /* USER CODE END 4 */
 
